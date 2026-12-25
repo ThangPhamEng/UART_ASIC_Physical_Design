@@ -1,0 +1,28 @@
+
+50. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:                224
+   Number of wire bits:            274
+   Number of public wires:          16
+   Number of public wire bits:      66
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                263
+     $_ANDNOT_                      73
+     $_AND_                          6
+     $_DFFE_PP0P_                   32
+     $_DFFE_PP1P_                    1
+     $_DFF_PP0_                     20
+     $_DFF_PP1_                      2
+     $_MUX_                         12
+     $_NAND_                        13
+     $_NOR_                          3
+     $_NOT_                          9
+     $_ORNOT_                        9
+     $_OR_                          66
+     $_XNOR_                         5
+     $_XOR_                         12
+
